@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learnings | Sachi Aratti</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .timeline { border-left: 2px solid var(--accent-cyan); padding-left: 2rem; margin-top: 2rem; }
+        .timeline-item { position: relative; margin-bottom: 3rem; }
+        .timeline-item::before {
+            content: ''; position: absolute; left: -2.6rem; top: 0;
+            width: 20px; height: 20px; border-radius: 50%;
+            background: var(--accent-purple); border: 4px solid var(--bg-primary);
+        }
+        .timeline-title { color: var(--accent-cyan); margin-bottom: 0.5rem; }
+        .timeline-date { font-size: 0.85rem; color: var(--accent-purple); margin-bottom: 1rem; display: inline-block; padding: 2px 8px; background: rgba(124, 58, 237, 0.08); border-radius: 4px; font-weight: 500; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">Sachi Aratti</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="learnings.html">Learnings</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="certificates.html">Certificates</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="animate">
+            <h1 class="section-title">Academic & Professional <span class="text-gradient">Learnings</span></h1>
+            <p class="section-subtitle">A timeline of my journey from basic algorithms to advanced distributed systems and AI.</p>
+        </div>
+
+        <div class="timeline animate delay-1">
+            <div class="timeline-item">
+                <div class="timeline-date">Advanced Edge-Fog-Cloud Architectures</div>
+                <h3 class="timeline-title">Distributed Systems & IoT Telematics</h3>
+                <p style="color: var(--text-secondary);">
+                    Learning to bridge the gap between embedded hardware (Pixhawk IMU) and cloud processing. Developed a deep understanding of optimizing data flow for real-time AI inference at the edge (YOLOv8) to reduce latency and bandwidth usage in vehicular systems.
+                </p>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-date">DevOps & Infrastructure</div>
+                <h3 class="timeline-title">Continuous Integration & Deployment</h3>
+                <p style="color: var(--text-secondary);">
+                    Gained robust knowledge in DevOps practices. Earned Infosys Foundation and TechA DevOps Engineer certifications. Mastered containerization, orchestration, and automated pipelines, emphasizing that shipping code reliably is as important as writing it.
+                </p>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-date">Computer Vision & AI</div>
+                <h3 class="timeline-title">Algorithm Analysis & Model Optimization</h3>
+                <p style="color: var(--text-secondary);">
+                    Explored OpenCV, MediaPipe, and YOLO models. Built practical solutions like gesture-controlled interfaces (Mouse Master) and evaluated proctoring algorithms for fairness and accuracy during hackathons.
+                </p>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-date">Foundation</div>
+                <h3 class="timeline-title">Web Technologies & Software Engineering</h3>
+                <p style="color: var(--text-secondary);">
+                    Built a strong foundation in modern web frameworks, responsive design, and software engineering principles. Focused on clean code, SOLID principles, and architectural patterns.
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sachi Aratti. Designed with precision and passion.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

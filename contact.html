@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Sachi Aratti</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .input-group {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        .input-group label {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+
+        .input-group input,
+        .input-group textarea {
+            background: rgba(15, 23, 42, 0.04);
+            border: 1px solid var(--glass-border);
+            padding: 1rem;
+            border-radius: 8px;
+            color: var(--text-primary);
+            font-family: inherit;
+            transition: var(--transition);
+        }
+
+        .input-group input:focus,
+        .input-group textarea:focus {
+            outline: none;
+            border-color: var(--accent-purple);
+            background: rgba(255, 255, 255, 0.8);
+        }
+
+        .social-link {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1rem;
+            background: rgba(15, 23, 42, 0.04);
+            border-radius: 10px;
+            transition: var(--transition);
+            margin-bottom: 1rem;
+        }
+
+        .social-link:hover {
+            background: rgba(124, 58, 237, 0.08);
+            transform: translateX(10px);
+        }
+
+        .social-link i {
+            font-size: 1.5rem;
+            color: var(--accent-purple);
+            width: 30px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="logo">Sachi Aratti</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="learnings.html">Learnings</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="certificates.html">Certificates</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="animate">
+            <h1 class="section-title">Let's <span class="text-gradient">Connect</span></h1>
+            <p class="section-subtitle">Interested in collaborating or discussing distributed systems, web
+                architectures, and software engineering?</p>
+        </div>
+
+        <div class="grid-2" style="margin-top: 3rem;">
+            <!-- Social Info -->
+            <div class="glass-panel animate delay-1">
+                <h3 style="margin-bottom: 2rem; color: var(--accent-cyan);">Get In Touch</h3>
+                <a href="#" class="social-link">
+                    <i class="fa-solid fa-envelope"></i>
+                    <div>
+                        <strong>Email</strong>
+                        <span
+                            style="display: block; font-size: 0.85rem; color: var(--text-secondary);">sachiaratti682@gmail.com</span>
+                    </div>
+                </a>
+                <a href="#" class="social-link">
+                    <i class="fa-brands fa-github"></i>
+                    <div>
+                        <strong>GitHub</strong>
+                        <span
+                            style="display: block; font-size: 0.85rem; color: var(--text-secondary);">https://github.com/nvmindd843</span>
+                    </div>
+                </a>
+                <a href="#" class="social-link">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <strong>Location</strong>
+                        <span style="display: block; font-size: 0.85rem; color: var(--text-secondary);">India,
+                            Karnataka, Dharwad</span>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="glass-panel animate delay-2">
+                <h3 style="margin-bottom: 2rem; color: var(--accent-purple);">Send a Message</h3>
+                <form class="contact-form" action="#" method="POST"
+                    onsubmit="event.preventDefault(); alert('Message feature is a visual placeholder. Backend not connected.');">
+                    <div class="input-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" required placeholder="John Doe">
+                    </div>
+                    <div class="input-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" required placeholder="john@example.com">
+                    </div>
+                    <div class="input-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="5" required placeholder="How can we collaborate?"></textarea>
+                    </div>
+                    <button type="submit" class="btn" style="margin-top: 1rem; text-align: center; width: 100%;">Send
+                        Message</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Sachi Aratti. Designed with precision and passion.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
